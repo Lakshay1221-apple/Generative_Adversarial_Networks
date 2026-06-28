@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Training outputs
+checkpoints/
+models/
+runs/
+outputs/
+generated/
+*.pt
+*.pth
+*.ckpt
+
+# Large local datasets
+img_align_celeba/
+*.zip
+*.tar
+*.tar.gz
